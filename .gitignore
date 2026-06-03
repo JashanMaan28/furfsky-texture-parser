@@ -29,3 +29,13 @@ Furfsky-Reborn/
 
 # Generated output
 extracted_item_textures/
+
+# Catharsis pipeline inputs/outputs
+*.cats
+*.cats.zip
+pack.mcmeta
+unpacked_pack/
+neu_fallback_textures/
+full_item_textures/
+NEU-REPO/
+minecraft-1.8.9.jar
